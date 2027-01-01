@@ -1,6 +1,7 @@
 {
   "fromCurrency": "THB",
   "toCurrency": "CHF",
-  "rate": 0.025521,
-  "lastUpdate": 1798783126755
+  "rate": 0.025521007,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

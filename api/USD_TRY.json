@@ -1,6 +1,7 @@
 {
   "fromCurrency": "USD",
   "toCurrency": "TRY",
-  "rate": 51.8376004,
-  "lastUpdate": 1798783126718
+  "rate": 51.8376,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

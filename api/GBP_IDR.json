@@ -1,6 +1,7 @@
 {
   "fromCurrency": "GBP",
   "toCurrency": "IDR",
-  "rate": 23536.062425,
-  "lastUpdate": 1798783126723
+  "rate": 23536.062,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

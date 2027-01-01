@@ -1,6 +1,7 @@
 {
   "fromCurrency": "HUF",
   "toCurrency": "CHF",
-  "rate": 0.0025268,
-  "lastUpdate": 1798783126723
+  "rate": 0.0025268212,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

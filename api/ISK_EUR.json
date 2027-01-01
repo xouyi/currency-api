@@ -1,6 +1,7 @@
 {
   "fromCurrency": "ISK",
   "toCurrency": "EUR",
-  "rate": 135,
-  "lastUpdate": 1798783126731
+  "rate": 0.0074074074,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

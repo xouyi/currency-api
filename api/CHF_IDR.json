@@ -1,6 +1,7 @@
 {
   "fromCurrency": "CHF",
   "toCurrency": "IDR",
-  "rate": 21289.5428385,
-  "lastUpdate": 1798783126731
+  "rate": 21289.543,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

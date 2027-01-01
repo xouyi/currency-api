@@ -2,5 +2,6 @@
   "fromCurrency": "AUD",
   "toCurrency": "CNY",
   "rate": 4.321188,
-  "lastUpdate": 1798783126737
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

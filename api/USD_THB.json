@@ -1,6 +1,7 @@
 {
   "fromCurrency": "USD",
   "toCurrency": "THB",
-  "rate": 34.0897496,
-  "lastUpdate": 1798783126718
+  "rate": 34.08975,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

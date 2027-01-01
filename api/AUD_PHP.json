@@ -1,6 +1,7 @@
 {
   "fromCurrency": "AUD",
   "toCurrency": "PHP",
-  "rate": 41.6625842,
-  "lastUpdate": 1798783126737
+  "rate": 41.662584,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

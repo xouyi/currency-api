@@ -1,6 +1,7 @@
 {
   "fromCurrency": "USD",
   "toCurrency": "IDR",
-  "rate": 18522.0028342,
-  "lastUpdate": 1798783126718
+  "rate": 18522.003,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

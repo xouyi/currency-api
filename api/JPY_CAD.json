@@ -1,6 +1,7 @@
 {
   "fromCurrency": "JPY",
   "toCurrency": "CAD",
-  "rate": 0.0088769,
-  "lastUpdate": 1798783126719
+  "rate": 0.0088768811,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

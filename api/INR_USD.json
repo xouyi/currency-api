@@ -1,6 +1,7 @@
 {
   "fromCurrency": "INR",
   "toCurrency": "USD",
-  "rate": 0.0106915,
-  "lastUpdate": 1798783126748
+  "rate": 0.010691455,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

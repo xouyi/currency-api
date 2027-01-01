@@ -1,6 +1,7 @@
 {
   "fromCurrency": "IDR",
   "toCurrency": "TRY",
-  "rate": 0.0027987,
-  "lastUpdate": 1798783126746
+  "rate": 0.0027987038,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

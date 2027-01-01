@@ -1,6 +1,7 @@
 {
   "fromCurrency": "IDR",
   "toCurrency": "THB",
-  "rate": 0.0018405,
-  "lastUpdate": 1798783126746
+  "rate": 0.0018405002,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

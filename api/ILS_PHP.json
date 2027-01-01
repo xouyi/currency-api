@@ -1,6 +1,7 @@
 {
   "fromCurrency": "ILS",
   "toCurrency": "PHP",
-  "rate": 19.0275758,
-  "lastUpdate": 1798783126747
+  "rate": 19.027576,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

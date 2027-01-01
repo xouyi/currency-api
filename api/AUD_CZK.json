@@ -1,6 +1,7 @@
 {
   "fromCurrency": "AUD",
   "toCurrency": "CZK",
-  "rate": 15.0055113,
-  "lastUpdate": 1798783126737
+  "rate": 15.005511,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

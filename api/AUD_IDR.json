@@ -1,6 +1,7 @@
 {
   "fromCurrency": "AUD",
   "toCurrency": "IDR",
-  "rate": 12005.8420086,
-  "lastUpdate": 1798783126737
+  "rate": 12005.842,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

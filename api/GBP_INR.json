@@ -1,6 +1,7 @@
 {
   "fromCurrency": "GBP",
   "toCurrency": "INR",
-  "rate": 118.8527011,
-  "lastUpdate": 1798783126723
+  "rate": 118.8527,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

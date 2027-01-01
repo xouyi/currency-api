@@ -1,6 +1,7 @@
 {
   "fromCurrency": "USD",
   "toCurrency": "KRW",
-  "rate": 1328.3514407,
-  "lastUpdate": 1798783126718
+  "rate": 1328.3514,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

@@ -1,6 +1,7 @@
 {
   "fromCurrency": "KRW",
   "toCurrency": "NOK",
-  "rate": 0.0075338,
-  "lastUpdate": 1798783126749
+  "rate": 0.0075338179,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

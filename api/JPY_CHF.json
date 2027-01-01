@@ -1,6 +1,7 @@
 {
   "fromCurrency": "JPY",
   "toCurrency": "CHF",
-  "rate": 0.0053506,
-  "lastUpdate": 1798783126719
+  "rate": 0.0053506478,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

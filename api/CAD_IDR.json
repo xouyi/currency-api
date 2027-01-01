@@ -1,6 +1,7 @@
 {
   "fromCurrency": "CAD",
   "toCurrency": "IDR",
-  "rate": 12832.5304359,
-  "lastUpdate": 1798783126742
+  "rate": 12832.53,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

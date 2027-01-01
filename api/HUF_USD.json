@@ -1,6 +1,7 @@
 {
   "fromCurrency": "HUF",
   "toCurrency": "USD",
-  "rate": 0.0029044,
-  "lastUpdate": 1798783126723
+  "rate": 0.0029043765,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

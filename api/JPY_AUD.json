@@ -1,6 +1,7 @@
 {
   "fromCurrency": "JPY",
   "toCurrency": "AUD",
-  "rate": 0.0094881,
-  "lastUpdate": 1798783126719
+  "rate": 0.0094881181,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

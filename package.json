@@ -1,16 +1,13 @@
 {
   "name": "currency-api",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "Free currency exchange rate API, built from the European Central Bank reference rates",
+  "private": true,
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start" : "node index.js"
+    "start": "node index.js",
+    "test": "node --test"
   },
-  "author": "WoXy-Sensei",
-  "license": "ISC",
-  "dependencies": {
-    "chillout": "^5.0.0"
-  }
+  "author": "xouyi",
+  "license": "ISC"
 }

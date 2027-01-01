@@ -1,6 +1,7 @@
 {
   "fromCurrency": "KRW",
   "toCurrency": "AUD",
-  "rate": 0.0011614,
-  "lastUpdate": 1798783126749
+  "rate": 0.0011614014,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }

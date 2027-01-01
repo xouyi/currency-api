@@ -1,6 +1,7 @@
 {
   "fromCurrency": "CHF",
   "toCurrency": "INR",
-  "rate": 107.5081985,
-  "lastUpdate": 1798783126731
+  "rate": 107.5082,
+  "lastUpdate": 1798675200000,
+  "date": "2026-12-31"
 }
